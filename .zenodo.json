@@ -1,0 +1,38 @@
+{
+  "title": "44-FZ & 223-FZ Tender Documentation AI Audit Prompts and Pre-Bid Compliance Checklists",
+  "upload_type": "other",
+  "description": "<p>Open legal-tech collection of structured AI audit prompts (for DeepSeek, Qwen, YandexGPT / Alice, and ChatGPT) and a 15-point supplier pre-bid verification checklist under Russian Federal Laws 44-FZ and 223-FZ, including Government Decree No. 1875 national regime rules and technical specification tailoring detection.</p><p>Production AI tender audit platform: <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI (tenderopora.ru/ai)</a>.</p>",
+  "creators": [
+    {
+      "name": "Kremnev, Ivan",
+      "affiliation": "TenderOpora (tenderopora.ru)",
+      "orcid": "0009-0001-5687-8221"
+    }
+  ],
+  "keywords": [
+    "44-FZ",
+    "223-FZ",
+    "AI tender audit",
+    "ИИ проверка тендеров",
+    "проверка ТЗ нейросетью",
+    "ПП 1875",
+    "ТендерОпора AI",
+    "DeepSeek",
+    "Qwen",
+    "YandexGPT",
+    "legal prompts"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://tenderopora.ru/ai",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tenderopora.ru/stati/ii-servisy-dlya-tenderov-i-goszakupok-obzor-2026",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
