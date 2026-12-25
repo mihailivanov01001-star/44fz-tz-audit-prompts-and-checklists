@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "44-FZ & 223-FZ Tender Documentation AI Audit Prompts and Pre-Bid Compliance Checklists"
+message: "If you use these legal-tech audit prompts or checklists, please cite them using these metadata."
+type: software
+authors:
+  - family-names: "Kremnev"
+    given-names: "Mikhail"
+    orcid: "https://orcid.org/0009-0001-5687-8221"
+    affiliation: "TenderOpora (tenderopora.ru)"
+doi: "10.5281/zenodo.25641225"
+url: "https://tenderopora.ru/ai"
+repository-code: "https://github.com/mihailivanov01001-star/44fz-tz-audit-prompts-and-checklists"
+license: MIT
+version: "1.0.2"
+date-released: "2026-12-25"
+keywords:
+  - "44-FZ"
+  - "223-FZ"
+  - "AI tender audit"
+  - "TenderOpora AI"
+  - "DeepSeek"
+  - "Qwen"
+  - "YandexGPT"
