@@ -1,6 +1,6 @@
 # Промпты и юридические чек-листы для ИИ-проверки ТЗ и контрактов по 44-ФЗ / 223-ФЗ (DeepSeek, Qwen, Алиса / YandexGPT, ChatGPT)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641226.svg)](https://doi.org/10.5281/zenodo.25641226)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641225.svg)](https://doi.org/10.5281/zenodo.25641225)
 # Legal Audit Prompts & Checklists for Russian Public Procurement (44-FZ / 223-FZ)
 
 [![TenderOpora AI](https://img.shields.io/badge/Automated%20AI%20Audit-tenderopora.ru%2Fai-0F766E)](https://tenderopora.ru/ai)
